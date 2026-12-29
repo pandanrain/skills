@@ -24,6 +24,11 @@ function probeCmd(cmd: string, args: string[]): { ok: boolean; output: string } 
   }
 }
 
+function displayHomePath(p: string): string {
+  const home = os.homedir();
+  return p.startsWith(home) ? `~${p.slice(home.length)}` : p;
+}
+
 function checkUv(): { ok: boolean; output: string } {
   const candidates = [
     'uv',
@@ -33,7 +38,7 @@ function checkUv(): { ok: boolean; output: string } {
   ];
   for (const bin of candidates) {
     const res = probeCmd(bin, ['--version']);
-    if (res.ok) return { ok: true, output: `${res.output} (${bin})` };
+    if (res.ok) return { ok: true, output: `${res.output} (${displayHomePath(bin)})` };
   }
   return { ok: false, output: '' };
 }
@@ -47,7 +52,7 @@ function checkChromium(): { ok: boolean; output: string } {
     if (!fs.existsSync(dir)) continue;
     const entries = fs.readdirSync(dir).filter((d) => d.startsWith('chromium'));
     if (entries.length > 0) {
-      return { ok: true, output: `${entries[0]} (${dir})` };
+      return { ok: true, output: `${entries[0]} (${displayHomePath(dir)})` };
     }
   }
   return { ok: false, output: '' };

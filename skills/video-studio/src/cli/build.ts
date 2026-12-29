@@ -151,7 +151,7 @@ async function main() {
       lang: isEn ? 'en' : 'zh',
     });
     console.log('\n🎧 Voice audition files ready:');
-    for (const f of files) console.log(`   • ${f}`);
+    for (const f of files) console.log(`   • ${path.relative(ROOT_DIR, f)}`);
     return;
   }
 
@@ -217,7 +217,7 @@ async function main() {
         timelineJsonPath,
         outputPngPath: coverPath,
       });
-      console.log(`✅ Cover ready: ${coverPath} (${formatBytes(fs.statSync(coverPath).size)})`);
+      console.log(`✅ Cover ready: ${path.relative(ROOT_DIR, coverPath)} (${formatBytes(fs.statSync(coverPath).size)})`);
     }
 
     // 5. Render video (versioned filename by default -> never overwrites old renders!)
@@ -248,7 +248,7 @@ async function main() {
       updateSymlink(mp4FileName, latestLink);
     }
 
-    console.log(`✅ MP4 ready: ${mp4Path} (${formatBytes(fs.statSync(mp4Path).size)})`);
+    console.log(`✅ MP4 ready: ${path.relative(ROOT_DIR, mp4Path)} (${formatBytes(fs.statSync(mp4Path).size)})`);
 
     if (args.exportGif && !args.onlySceneId) {
       const gifPath = path.join(outDir, `${storyboard.project}-${fmt}-${stamp}.gif`);
@@ -258,7 +258,7 @@ async function main() {
         width: fmt === '16x9' ? 720 : 390,
         fps: 10,
       });
-      console.log(`✅ GIF ready: ${gifPath} (${formatBytes(fs.statSync(gifPath).size)})`);
+      console.log(`✅ GIF ready: ${path.relative(ROOT_DIR, gifPath)} (${formatBytes(fs.statSync(gifPath).size)})`);
     }
 
     if (args.verify) {
@@ -268,7 +268,7 @@ async function main() {
         timeline,
         outDir: verifyDir,
       });
-      console.log(`🔍 Verification contact sheet: ${contactSheetPath}`);
+      console.log(`🔍 Verification contact sheet: ${path.relative(ROOT_DIR, contactSheetPath)}`);
     }
   }
 }
