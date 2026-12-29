@@ -1,0 +1,43 @@
+{
+  "name": "video-studio",
+  "version": "0.2.0",
+  "type": "module",
+  "license": "MIT",
+  "description": "Storyboard-as-Code live promo video factory for developer tools & AI agents (Desktop + Mobile PWA + CLI, privacy guard, auto-pacing, 16:9 & 9:16 + covers)",
+  "keywords": [
+    "video",
+    "remotion",
+    "playwright",
+    "vhs",
+    "agent-skill",
+    "demo-video",
+    "storyboard"
+  ],
+  "scripts": {
+    "doctor": "tsx src/cli/doctor.ts",
+    "build:video": "tsx src/cli/build.ts",
+    "new:project": "tsx src/cli/new-project.ts",
+    "tts": "tsx src/pipeline/tts.ts",
+    "audio": "tsx src/pipeline/audio-gen.ts",
+    "capture": "tsx src/pipeline/capture.ts",
+    "render": "tsx src/pipeline/render.ts",
+    "studio": "remotion studio src/remotion/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.286",
+    "@remotion/media-utils": "^4.0.286",
+    "@remotion/transitions": "^4.0.286",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "^4.0.286"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "playwright": "^1.51.1",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2"
+  }
+}

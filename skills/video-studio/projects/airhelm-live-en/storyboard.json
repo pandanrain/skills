@@ -1,0 +1,283 @@
+{
+  "project": "airhelm-live-en",
+  "title": "Airhelm — Multi-Engine Local Coding Workbench & Mobile Companion",
+  "fps": 30,
+  "format": "16x9",
+  "showProgressBar": true,
+  "highlightWords": [
+    "Airhelm",
+    "Antigravity",
+    "Codex",
+    "Ask mode",
+    "Approve",
+    "diffs",
+    "Doctor",
+    "worktrees",
+    "QR code",
+    "GitHub",
+    "airhelm up"
+  ],
+  "theme": {
+    "accent": "#38bdf8",
+    "accentSecondary": "#34d399",
+    "bg": "#060913"
+  },
+  "tts": {
+    "provider": "edge-tts",
+    "voice": "en-US-AndrewNeural",
+    "rate": "+16%",
+    "pitch": "+1Hz",
+    "mastering": "natural"
+  },
+  "bgm": {
+    "enabled": true,
+    "volume": 0.13,
+    "duckedVolume": 0.04
+  },
+  "cover": {
+    "kicker": "OPEN-SOURCE · LOCAL-FIRST AI WORKBENCH",
+    "headline": "Local Multi-Engine AI\nSeamless Mobile Takeover",
+    "subheadline": "Steer Antigravity, OpenAI Codex, Claude & DeepSeek locally — approve writes, review diffs & run @all group reviews",
+    "badges": [
+      "Antigravity + Codex",
+      "0 B Code Uploaded",
+      "Mobile Diff Review",
+      "Open Source"
+    ],
+    "previewImage": "projects/airhelm-live-en/assets/cover-preview.png",
+    "previewKind": "desktop",
+    "frameTheme": "light",
+    "windowTitle": "Airhelm Rooms · @antigravity + @codex"
+  },
+  "captures": [],
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "kicker": "LOCAL-FIRST AI CODING WORKBENCH",
+      "headline": "Multi-Engine Local Workbench\nSeamless Mobile Takeover",
+      "subheadline": "Steer Antigravity, Codex, Claude Code & DeepSeek from desktop or phone — your code never leaves your machine",
+      "tags": [
+        "Antigravity",
+        "OpenAI Codex",
+        "Claude Code",
+        "DeepSeek",
+        "0 B Code Uploaded"
+      ],
+      "narration": "Coding agents run for ten minutes straight. With open-source Airhelm, run locally on desktop and take over anytime from your phone.",
+      "padBeforeSec": 0.1,
+      "padAfterSec": 0.25,
+      "sfx": [
+        { "atPct": 0.01, "kind": "riser", "volume": 0.35 }
+      ]
+    },
+    {
+      "id": "desktop-workbench",
+      "type": "desktop",
+      "chapterLabel": "01 · Multi-Engine Workbench",
+      "frameTheme": "light",
+      "kicker": "01 · MULTI-ENGINE WORKBENCH",
+      "badge": "Live Capture",
+      "leftLabel": "Airhelm Desktop · MacBook Pro",
+      "headline": "One Local Control Plane\nSwitch Engines & Effort Live",
+      "subheadline": "Discover local engines and models automatically, dial reasoning effort, pick your repo, and enable Ask write approvals.",
+      "bullets": [
+        "Unified UI across Antigravity, OpenAI Codex, Claude & DeepSeek",
+        "Visual reasoning effort slider & live quota status",
+        "Ask approval gate pauses before risky writes or commands"
+      ],
+      "videoAsset": "projects/airhelm-live-en/assets/01-desktop-workbench.mp4",
+      "videoStartSec": 0,
+      "videoFit": "auto",
+      "videoMaxRate": 2.6,
+      "narration": "Control Antigravity and Codex in one local workbench. Switch models, dial reasoning effort, enable Ask mode, and step away.",
+      "padBeforeSec": 0.12,
+      "padAfterSec": 0.25,
+      "camera": [
+        { "atPct": 0.0, "durationSec": 0.45, "scale": 1.0 },
+        { "atPct": 0.18, "durationSec": 0.65, "scale": 1.05, "xPct": -2, "yPct": -1 },
+        { "atPct": 0.72, "durationSec": 0.65, "scale": 1.0, "xPct": 0, "yPct": 0 }
+      ],
+      "sfx": [
+        { "atPct": 0.0, "kind": "whoosh", "volume": 0.35 },
+        { "atPct": 0.17, "kind": "click", "volume": 0.4 }
+      ]
+    },
+    {
+      "id": "mobile-takeover",
+      "type": "phone",
+      "chapterLabel": "02 · Mobile Takeover",
+      "frameTheme": "light",
+      "kicker": "02 · SEAMLESS MOBILE TAKEOVER",
+      "badge": "Live Streaming",
+      "headline": "Approve, Stream Tools\n& Queue Follow-ups Mid-Run",
+      "subheadline": "Your desktop session syncs straight to your phone. Tap Approve & Run, watch tests pass live, and queue your next prompt without waiting.",
+      "bullets": [
+        "One-tap Approve & Run with live step counter & timer",
+        "Queue follow-up prompts mid-run — auto-dequeues seamlessly",
+        "Durable SQLite WAL sync survives sleep and mobile drops"
+      ],
+      "videoAsset": "projects/airhelm-live-en/assets/02-mobile-takeover-paced.mp4",
+      "videoStartSec": 0,
+      "videoFit": "auto",
+      "videoMaxRate": 2.4,
+      "narration": "Pick up your phone to approve writes in one tap, watch live tool calls and tests stream, and queue your next prompt mid-run.",
+      "padBeforeSec": 0.12,
+      "padAfterSec": 0.3,
+      "camera": [
+        { "atPct": 0.0, "durationSec": 0.45, "scale": 1.0, "rotateYDeg": -3 },
+        { "atPct": 0.2, "durationSec": 0.65, "scale": 1.11, "yPct": -3, "rotateYDeg": 0 },
+        { "atPct": 0.6, "durationSec": 0.65, "scale": 1.07, "yPct": 3, "rotateYDeg": 0 },
+        { "atPct": 0.86, "durationSec": 0.55, "scale": 1.0, "yPct": 0, "rotateYDeg": -2 }
+      ],
+      "sfx": [
+        { "atPct": 0.0, "kind": "whoosh", "volume": 0.35 },
+        { "atPct": 0.27, "kind": "click", "volume": 0.48 },
+        { "atPct": 0.31, "kind": "chime", "volume": 0.42 },
+        { "atPct": 0.58, "kind": "pop", "volume": 0.38 }
+      ]
+    },
+    {
+      "id": "mobile-diff",
+      "type": "phone",
+      "chapterLabel": "03 · Mobile Diff Review",
+      "frameTheme": "light",
+      "kicker": "03 · MOBILE-NATIVE DIFF REVIEW",
+      "badge": "Wrap · Per-File Revert",
+      "headline": "Ditch Tiny Mobile SSH\nReview Clean Diffs Anywhere",
+      "subheadline": "Syntax-highlighted vertical diffs built for mobile screens — toggle soft wrap and safely revert any file in two taps.",
+      "bullets": [
+        "Crisp red/green line-level diffs with exact change counts",
+        "One-tap soft line wrap — zero horizontal scrolling",
+        "Safe two-step single-file revert or full round rollback"
+      ],
+      "videoAsset": "projects/airhelm-live-en/assets/03-mobile-diff-and-revert.mp4",
+      "videoStartSec": 1.5,
+      "videoFit": "auto",
+      "videoMaxRate": 2.2,
+      "narration": "Inspect clean syntax-highlighted diffs right on your phone, toggle soft wrap, and revert any file in two taps.",
+      "padBeforeSec": 0.12,
+      "padAfterSec": 0.25,
+      "camera": [
+        { "atPct": 0.0, "durationSec": 0.45, "scale": 1.0, "rotateYDeg": -3 },
+        { "atPct": 0.24, "durationSec": 0.65, "scale": 1.13, "yPct": 3, "rotateYDeg": 0 },
+        { "atPct": 0.78, "durationSec": 0.55, "scale": 1.0, "yPct": 0, "rotateYDeg": -2 }
+      ],
+      "sfx": [
+        { "atPct": 0.0, "kind": "whoosh", "volume": 0.35 },
+        { "atPct": 0.2, "kind": "click", "volume": 0.42 }
+      ]
+    },
+    {
+      "id": "rooms-multi-agent",
+      "type": "desktop",
+      "chapterLabel": "04 · Multi-Agent Rooms",
+      "frameTheme": "light",
+      "kicker": "04 · MULTI-AGENT ROOMS",
+      "badge": "@antigravity + @codex",
+      "leftLabel": "Airhelm Rooms · rate-limiter Architecture Review",
+      "headline": "Cross-Engine Group Rooms\n@all Parallel Code Reviews",
+      "subheadline": "Bind Antigravity and Codex into one shared room in safe read-only mode — mention @all for instant parallel peer review.",
+      "bullets": [
+        "Bind different local engines across teammates in one room",
+        "Safe read-only defaults with per-agent reply quotas",
+        "@all dispatches Antigravity and Codex in parallel"
+      ],
+      "videoAsset": "projects/airhelm-live-en/assets/06-desktop-rooms-paced.mp4",
+      "videoStartSec": 0,
+      "videoFit": "auto",
+      "videoMaxRate": 2.2,
+      "narration": "Need a second opinion? Bind Antigravity and Codex into a shared read-only room, mention at all, and watch both review in parallel.",
+      "padBeforeSec": 0.12,
+      "padAfterSec": 0.35,
+      "camera": [
+        { "atPct": 0.0, "durationSec": 0.45, "scale": 1.0 },
+        { "atPct": 0.36, "durationSec": 0.65, "scale": 1.04, "xPct": -1, "yPct": 1 },
+        { "atPct": 0.72, "durationSec": 0.65, "scale": 1.06, "xPct": -2, "yPct": -2 }
+      ],
+      "sfx": [
+        { "atPct": 0.0, "kind": "whoosh", "volume": 0.35 },
+        { "atPct": 0.34, "kind": "pop", "volume": 0.42 },
+        { "atPct": 0.7, "kind": "chime", "volume": 0.42 }
+      ]
+    },
+    {
+      "id": "mobile-doctor-stats",
+      "type": "phone",
+      "chapterLabel": "05 · Doctor & Analytics",
+      "frameTheme": "light",
+      "kicker": "05 · OBSERVABILITY & CLEANUP",
+      "badge": "Doctor · Usage Stats",
+      "headline": "Built-In Doctor, Worktrees\n& 7-Day Token Analytics",
+      "subheadline": "Audit daemon health, prune idle Git worktrees to reclaim disk, and track 7-day token usage by engine or project.",
+      "bullets": [
+        "One-tap airhelm doctor diagnostics & security audit",
+        "Visual Git worktree disk usage and idle cleanup",
+        "7d / 30d token and duration breakdown by engine or repo"
+      ],
+      "videoAsset": "projects/airhelm-live-en/assets/04-mobile-doctor-stats.mp4",
+      "videoStartSec": 0,
+      "videoFit": "auto",
+      "videoMaxRate": 2.2,
+      "narration": "Check local health with built-in Doctor, prune idle Git worktrees, and track token usage across engines and repos.",
+      "padBeforeSec": 0.12,
+      "padAfterSec": 0.25,
+      "camera": [
+        { "atPct": 0.0, "durationSec": 0.45, "scale": 1.0, "rotateYDeg": -3 },
+        { "atPct": 0.36, "durationSec": 0.65, "scale": 1.12, "yPct": 2, "rotateYDeg": 0 },
+        { "atPct": 0.78, "durationSec": 0.55, "scale": 1.0, "yPct": 0, "rotateYDeg": -2 }
+      ],
+      "sfx": [
+        { "atPct": 0.0, "kind": "whoosh", "volume": 0.35 },
+        { "atPct": 0.35, "kind": "click", "volume": 0.4 }
+      ]
+    },
+    {
+      "id": "desktop-pair-share",
+      "type": "desktop",
+      "chapterLabel": "06 · Pairing & Sharing",
+      "frameTheme": "light",
+      "kicker": "06 · ZERO-INSTALL PAIRING & SHARING",
+      "badge": "Scoped Share Codes",
+      "leftLabel": "Airhelm Settings · Pairing & Scoped Share",
+      "headline": "Scan to Pair in Seconds\nScoped, Revocable Sharing",
+      "subheadline": "Connect your phone via QR code with zero app install, or issue revocable share codes capped by repo, engine, approval mode, and expiry.",
+      "bullets": [
+        "Instant QR pairing for zero-install mobile PWA companion",
+        "Share codes scoped by repos, engines, Read-only/Ask & TTL",
+        "Hot-reload workspace config, concurrency & webhooks"
+      ],
+      "videoAsset": "projects/airhelm-live-en/assets/05-desktop-settings-pair.mp4",
+      "videoStartSec": 0,
+      "videoFit": "auto",
+      "videoMaxRate": 2.2,
+      "narration": "Scan a QR code to pair your phone, or issue revocable share codes scoped by repo, engine, and approval ceiling.",
+      "padBeforeSec": 0.12,
+      "padAfterSec": 0.25,
+      "camera": [
+        { "atPct": 0.0, "durationSec": 0.45, "scale": 1.0 },
+        { "atPct": 0.42, "durationSec": 0.65, "scale": 1.05, "xPct": -2, "yPct": 0 },
+        { "atPct": 0.8, "durationSec": 0.55, "scale": 1.0, "xPct": 0, "yPct": 0 }
+      ],
+      "sfx": [
+        { "atPct": 0.0, "kind": "whoosh", "volume": 0.35 },
+        { "atPct": 0.4, "kind": "pop", "volume": 0.38 }
+      ]
+    },
+    {
+      "id": "outro",
+      "type": "outro",
+      "headline": "Airhelm",
+      "subheadline": "Open-Source & Local-First · macOS / Windows Desktop App & CLI",
+      "command": "airhelm up",
+      "ctaUrl": "github.com/pandanrain/airhelm",
+      "narration": "Airhelm is open source and ready in two minutes. Star it on GitHub and run airhelm up.",
+      "padBeforeSec": 0.12,
+      "padAfterSec": 0.75,
+      "sfx": [
+        { "atPct": 0.0, "kind": "whoosh", "volume": 0.32 },
+        { "atPct": 0.06, "kind": "chime", "volume": 0.45 }
+      ]
+    }
+  ]
+}

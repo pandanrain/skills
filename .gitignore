@@ -1,0 +1,11 @@
+node_modules/
+**/node_modules/
+**/out/
+**/.cache/
+**/demo-sandbox/
+**/public/projects/
+**/public/studio-audio/
+**/public/active-timeline.json
+**/projects/*/build/
+*.webm
+.DS_Store

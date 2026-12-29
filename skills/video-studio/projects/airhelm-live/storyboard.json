@@ -1,0 +1,287 @@
+{
+  "project": "airhelm-live",
+  "title": "Airhelm — 多引擎本地 AI 工作台与手机随身伴侣",
+  "fps": 30,
+  "format": "16x9",
+  "showProgressBar": true,
+  "highlightWords": [
+    "Airhelm",
+    "Ask",
+    "Diff",
+    "Worktree",
+    "Token",
+    "GitHub",
+    "多引擎",
+    "手机随时接管",
+    "批准放行",
+    "排队追问",
+    "单文件安全回滚",
+    "并行评审",
+    "扫码即连",
+    "可撤销分享码"
+  ],
+  "theme": {
+    "accent": "#38bdf8",
+    "accentSecondary": "#34d399",
+    "bg": "#060913"
+  },
+  "tts": {
+    "provider": "edge-tts",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+28%",
+    "pitch": "+2Hz",
+    "mastering": "natural"
+  },
+  "bgm": {
+    "enabled": true,
+    "volume": 0.13,
+    "duckedVolume": 0.04
+  },
+  "cover": {
+    "kicker": "OPEN-SOURCE · LOCAL-FIRST AI WORKBENCH",
+    "headline": "多引擎本地工作台\n离开工位，手机无缝接管",
+    "subheadline": "一屏统管 Claude / Codex / Antigravity / DeepSeek，手机审批、审 Diff、多 Agent 群聊",
+    "badges": [
+      "代码永不离机",
+      "手机一键审批",
+      "多 Agent 群聊",
+      "开源免费"
+    ],
+    "previewImage": "projects/airhelm-live/assets/cover-preview.png",
+    "previewKind": "desktop",
+    "frameTheme": "light",
+    "windowTitle": "Airhelm Rooms · 多 Agent 并行代码评审"
+  },
+  "captures": [],
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "kicker": "LOCAL-FIRST AI CODING WORKBENCH",
+      "headline": "多引擎本地 AI 工作台\n离开工位，手机无缝接管",
+      "subheadline": "Airhelm：统一调度本机全部编码 Agent，审批、审 Diff、多 Agent 群聊一屏搞定",
+      "tags": [
+        "Claude Code",
+        "Codex",
+        "Antigravity",
+        "DeepSeek",
+        "CodeBuddy",
+        "代码永不离机"
+      ],
+      "narration": "AI 写代码跑太久？开源的 Airhelm，电脑本地执行，手机随时接管。",
+      "padBeforeSec": 0.1,
+      "padAfterSec": 0.25,
+      "sfx": [
+        { "atPct": 0.01, "kind": "riser", "volume": 0.35 }
+      ]
+    },
+    {
+      "id": "desktop-workbench",
+      "type": "desktop",
+      "chapterLabel": "01 · 多引擎工作台",
+      "frameTheme": "light",
+      "kicker": "01 · 多引擎桌面工作台",
+      "badge": "真机实录",
+      "leftLabel": "Airhelm Desktop · MacBook Pro",
+      "headline": "多引擎统一指挥台\n模型与强度一键切换",
+      "subheadline": "自动发现本机全部在线引擎与配额，选定项目并开启 Ask 写前审批即可安心离开工位。",
+      "bullets": [
+        "统一接入 Antigravity / Codex / DeepSeek / CodeBuddy",
+        "可视滑轨调节思考强度，直连本地 Git 仓库",
+        "默认 Ask 安全门控，高危写入前自动挂起等待确认"
+      ],
+      "videoAsset": "projects/airhelm-live/assets/01-desktop-workbench.mp4",
+      "videoStartSec": 0,
+      "videoFit": "auto",
+      "videoMaxRate": 2.6,
+      "narration": "一屏管齐本机多引擎，切模型调强度，开 Ask 审批即可放心离位。",
+      "padBeforeSec": 0.12,
+      "padAfterSec": 0.25,
+      "camera": [
+        { "atPct": 0.0, "durationSec": 0.45, "scale": 1.0 },
+        { "atPct": 0.18, "durationSec": 0.65, "scale": 1.05, "xPct": -2, "yPct": -1 },
+        { "atPct": 0.72, "durationSec": 0.65, "scale": 1.0, "xPct": 0, "yPct": 0 }
+      ],
+      "sfx": [
+        { "atPct": 0.0, "kind": "whoosh", "volume": 0.35 },
+        { "atPct": 0.17, "kind": "click", "volume": 0.4 }
+      ]
+    },
+    {
+      "id": "mobile-takeover",
+      "type": "phone",
+      "chapterLabel": "02 · 手机接管",
+      "frameTheme": "light",
+      "kicker": "02 · 离开工位手机无缝接管",
+      "badge": "真实流式交互",
+      "headline": "审批放行、流式监控\n运行中随时排队追问",
+      "subheadline": "桌面任务秒级同步到手机 PWA，实时看着 Agent 调工具跑单测，不等跑完也能继续派新指令。",
+      "bullets": [
+        "手机一键「批准并执行」，实时跳动步数与耗时",
+        "运行中直接发送追问进排队卡片，本轮结束自动续跑",
+        "多轮代码改动与 Token 消耗实时汇总"
+      ],
+      "videoAsset": "projects/airhelm-live/assets/02-mobile-takeover-paced.mp4",
+      "videoStartSec": 0,
+      "videoFit": "auto",
+      "videoMaxRate": 2.4,
+      "narration": "手机自动同步会话，点批准放行，实时看工具跑单测，运行中还能直接排队追问。",
+      "padBeforeSec": 0.12,
+      "padAfterSec": 0.3,
+      "camera": [
+        { "atPct": 0.0, "durationSec": 0.45, "scale": 1.0, "rotateYDeg": -3 },
+        { "atPct": 0.2, "durationSec": 0.65, "scale": 1.11, "yPct": -3, "rotateYDeg": 0 },
+        { "atPct": 0.6, "durationSec": 0.65, "scale": 1.07, "yPct": 3, "rotateYDeg": 0 },
+        { "atPct": 0.86, "durationSec": 0.55, "scale": 1.0, "yPct": 0, "rotateYDeg": -2 }
+      ],
+      "sfx": [
+        { "atPct": 0.0, "kind": "whoosh", "volume": 0.35 },
+        { "atPct": 0.27, "kind": "click", "volume": 0.48 },
+        { "atPct": 0.31, "kind": "chime", "volume": 0.42 },
+        { "atPct": 0.58, "kind": "pop", "volume": 0.38 }
+      ]
+    },
+    {
+      "id": "mobile-diff",
+      "type": "phone",
+      "chapterLabel": "03 · 移动端审 Diff",
+      "frameTheme": "light",
+      "kicker": "03 · 移动端原生代码审查",
+      "badge": "软折行 · 单文件回滚",
+      "headline": "告别乱码终端\n指尖优雅审代码",
+      "subheadline": "专为手机竖屏打造的语法高亮 Diff 视图，轻松审阅每一行重构改动，随时安全回滚。",
+      "bullets": [
+        "红绿行级高亮与精确增删统计（+38 -12）",
+        "一键开启代码软折行，小屏无需横向拖拉",
+        "支持单文件二段确认还原与整轮回滚基线"
+      ],
+      "videoAsset": "projects/airhelm-live/assets/03-mobile-diff-and-revert.mp4",
+      "videoStartSec": 1.7,
+      "videoFit": "auto",
+      "videoMaxRate": 2.2,
+      "narration": "跑完直接看手机原生 Diff，一键软折行审核心代码，支持单文件安全回滚。",
+      "padBeforeSec": 0.12,
+      "padAfterSec": 0.25,
+      "camera": [
+        { "atPct": 0.0, "durationSec": 0.45, "scale": 1.0, "rotateYDeg": -3 },
+        { "atPct": 0.24, "durationSec": 0.65, "scale": 1.13, "yPct": 3, "rotateYDeg": 0 },
+        { "atPct": 0.78, "durationSec": 0.55, "scale": 1.0, "yPct": 0, "rotateYDeg": -2 }
+      ],
+      "sfx": [
+        { "atPct": 0.0, "kind": "whoosh", "volume": 0.35 },
+        { "atPct": 0.2, "kind": "click", "volume": 0.42 }
+      ]
+    },
+    {
+      "id": "rooms-multi-agent",
+      "type": "desktop",
+      "chapterLabel": "04 · 多 Agent 群聊",
+      "frameTheme": "light",
+      "kicker": "04 · 多 Agent 团队群聊协作",
+      "badge": "Rooms · 并行评审",
+      "leftLabel": "Airhelm Rooms · rate-limiter 架构评审群",
+      "headline": "多 Agent 同群协作\n@all 并行代码评审",
+      "subheadline": "把团队成员各自电脑上的本地 Agent 按安全只读策略接入同一群聊，一键并行排查与 Review。",
+      "bullets": [
+        "多成员跨设备组群，独立绑定不同引擎与模型",
+        "默认安全只读权限 + 回复配额上限防烧 Token",
+        "一句 @all 多 Agent 并行分析，直接输出带行号结论"
+      ],
+      "videoAsset": "projects/airhelm-live/assets/06-desktop-rooms-paced.mp4",
+      "videoStartSec": 0,
+      "videoFit": "auto",
+      "videoMaxRate": 2.2,
+      "narration": "拉个多 Agent 群聊，只读接入多台电脑模型；一句 at all，架构与测试并行评审出结论。",
+      "padBeforeSec": 0.12,
+      "padAfterSec": 0.35,
+      "camera": [
+        { "atPct": 0.0, "durationSec": 0.45, "scale": 1.0 },
+        { "atPct": 0.36, "durationSec": 0.65, "scale": 1.04, "xPct": -1, "yPct": 1 },
+        { "atPct": 0.72, "durationSec": 0.65, "scale": 1.06, "xPct": -2, "yPct": -2 }
+      ],
+      "sfx": [
+        { "atPct": 0.0, "kind": "whoosh", "volume": 0.35 },
+        { "atPct": 0.34, "kind": "pop", "volume": 0.42 },
+        { "atPct": 0.7, "kind": "chime", "volume": 0.42 }
+      ]
+    },
+    {
+      "id": "mobile-doctor-stats",
+      "type": "phone",
+      "chapterLabel": "05 · 体检与周报",
+      "frameTheme": "light",
+      "kicker": "05 · 可观测与本地治理",
+      "badge": "Doctor · 周报",
+      "headline": "设备体检、Worktree\n与 7 天用量周报",
+      "subheadline": "随时掌上巡检本地守护节点、一键清理空闲 Git Worktree，并按引擎与项目复盘 Token 消耗。",
+      "bullets": [
+        "airhelm doctor 一键巡检连接、引擎与安全基线",
+        "可视化查看 .worktrees 磁盘占用并一键释放空间",
+        "近 7 天 / 30 天 Token、耗时与轮次多维统计"
+      ],
+      "videoAsset": "projects/airhelm-live/assets/04-mobile-doctor-stats.mp4",
+      "videoStartSec": 0,
+      "videoFit": "auto",
+      "videoMaxRate": 2.2,
+      "narration": "内置设备体检、Worktree 一键清磁盘，还有近七天 Token 耗时周报。",
+      "padBeforeSec": 0.12,
+      "padAfterSec": 0.25,
+      "camera": [
+        { "atPct": 0.0, "durationSec": 0.45, "scale": 1.0, "rotateYDeg": -3 },
+        { "atPct": 0.36, "durationSec": 0.65, "scale": 1.12, "yPct": 2, "rotateYDeg": 0 },
+        { "atPct": 0.78, "durationSec": 0.55, "scale": 1.0, "yPct": 0, "rotateYDeg": -2 }
+      ],
+      "sfx": [
+        { "atPct": 0.0, "kind": "whoosh", "volume": 0.35 },
+        { "atPct": 0.35, "kind": "click", "volume": 0.4 }
+      ]
+    },
+    {
+      "id": "desktop-pair-share",
+      "type": "desktop",
+      "chapterLabel": "06 · 配对与分享",
+      "frameTheme": "light",
+      "kicker": "06 · 扫码即连与权限边界",
+      "badge": "零服务器 · 受控分享",
+      "leftLabel": "Airhelm Settings · 配对与受控分享",
+      "headline": "扫码配对免装 App\n按项目与权限精细分享",
+      "subheadline": "手机扫码即刻变身原生 PWA 控制台；需要团队协同时，签发带项目、引擎与审批上限的可撤销分享码。",
+      "bullets": [
+        "10 秒扫码配对，支持 Tailscale / Cloudflare 安全穿透",
+        "Share 分享码精确限定项目、引擎、Read-only / Ask 上限与有效期",
+        "支持网页端热改工作区、并发槽位与飞书/Slack 通知"
+      ],
+      "videoAsset": "projects/airhelm-live/assets/05-desktop-settings-pair.mp4",
+      "videoStartSec": 0,
+      "videoFit": "auto",
+      "videoMaxRate": 2.2,
+      "narration": "扫码即连免装 App，支持按仓库、引擎和权限上限签发可撤销分享码。",
+      "padBeforeSec": 0.12,
+      "padAfterSec": 0.25,
+      "camera": [
+        { "atPct": 0.0, "durationSec": 0.45, "scale": 1.0 },
+        { "atPct": 0.42, "durationSec": 0.65, "scale": 1.05, "xPct": -2, "yPct": 0 },
+        { "atPct": 0.8, "durationSec": 0.55, "scale": 1.0, "xPct": 0, "yPct": 0 }
+      ],
+      "sfx": [
+        { "atPct": 0.0, "kind": "whoosh", "volume": 0.35 },
+        { "atPct": 0.4, "kind": "pop", "volume": 0.38 }
+      ]
+    },
+    {
+      "id": "outro",
+      "type": "outro",
+      "headline": "Airhelm",
+      "subheadline": "开源本地优先 · 支持 macOS / Windows 桌面客户端与 CLI · 代码永不离机",
+      "command": "airhelm up",
+      "ctaUrl": "github.com/pandanrain/airhelm",
+      "narration": "Airhelm 现已开源，去 GitHub 搜索 Airhelm，两分钟上手。",
+      "padBeforeSec": 0.12,
+      "padAfterSec": 0.75,
+      "sfx": [
+        { "atPct": 0.0, "kind": "whoosh", "volume": 0.32 },
+        { "atPct": 0.06, "kind": "chime", "volume": 0.45 }
+      ]
+    }
+  ]
+}

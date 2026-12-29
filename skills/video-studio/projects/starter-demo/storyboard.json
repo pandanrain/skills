@@ -1,0 +1,120 @@
+{
+  "project": "starter-demo",
+  "title": "Video Studio — Live Promo Video Factory for DevTools & AI Agents",
+  "fps": 30,
+  "format": "16x9",
+  "showProgressBar": true,
+  "highlightWords": [
+    "Video Studio",
+    "16:9",
+    "9:16",
+    "Privacy Guard",
+    "Auto-Pacing",
+    "Storyboard-as-Code"
+  ],
+  "theme": {
+    "accent": "#38bdf8",
+    "accentSecondary": "#34d399",
+    "bg": "#060913"
+  },
+  "tts": {
+    "provider": "edge-tts",
+    "voice": "en-US-AndrewNeural",
+    "rate": "+16%",
+    "pitch": "+1Hz",
+    "mastering": "natural"
+  },
+  "bgm": {
+    "enabled": true,
+    "volume": 0.13,
+    "duckedVolume": 0.04
+  },
+  "cover": {
+    "kicker": "OPEN-SOURCE · STORYBOARD-AS-CODE",
+    "headline": "Live Demo Video Factory\nfor DevTools & AI Agents",
+    "subheadline": "Desktop + Mobile PWA + CLI captures with automatic privacy redaction, AI wait auto-pacing, 16:9 & 9:16 rendering, and cover export",
+    "badges": [
+      "Privacy Guard",
+      "Auto-Pacing",
+      "16:9 & 9:16",
+      "Cover Export"
+    ]
+  },
+  "captures": [],
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "kicker": "STORYBOARD-AS-CODE VIDEO FACTORY",
+      "headline": "Turn Real DevTools Into\nStudio-Grade Promo Videos",
+      "subheadline": "One JSON storyboard renders 16:9 horizontal, 9:16 vertical, high-res covers, and README GIFs automatically",
+      "tags": [
+        "Desktop + Mobile + CLI",
+        "Privacy Guard",
+        "AI Wait Auto-Pacing",
+        "Auto Captions"
+      ],
+      "narration": "Stop hand-editing launch videos. Video Studio compiles one Storyboard-as-Code file into studio-grade 16:9 and 9:16 promos.",
+      "padBeforeSec": 0.1,
+      "padAfterSec": 0.25,
+      "sfx": [
+        { "atPct": 0.01, "kind": "riser", "volume": 0.35 }
+      ]
+    },
+    {
+      "id": "highlights",
+      "type": "bento",
+      "chapterLabel": "01 · Core Capabilities",
+      "kicker": "BUILT FOR REAL LIVE CAPTURES",
+      "headline": "Engineered Around Real Recording Pain Points",
+      "cards": [
+        {
+          "badge": "PRIVACY GUARD",
+          "title": "REST + SSE Redaction",
+          "desc": "Transparently masks hostnames, /Users paths, and private repos while recording real live local apps.",
+          "accent": "cyan"
+        },
+        {
+          "badge": "AUTO-PACING",
+          "title": "Compress AI Thinking Gaps",
+          "desc": "Keeps real clicks at 1.2x, accelerates long agent waits to 4x, and auto-fits clip speed to TTS narration.",
+          "accent": "emerald"
+        },
+        {
+          "badge": "MULTI-SURFACE",
+          "title": "Desktop + Phone + CLI",
+          "desc": "Combine Playwright desktop/mobile PWA frames and VHS terminal clips into responsive 16:9 & 9:16 scenes.",
+          "accent": "violet"
+        },
+        {
+          "badge": "FAST ITERATION",
+          "title": "Audition, Draft & Covers",
+          "desc": "3s multi-voice audition, 5s single-scene preview, versioned non-overwriting MP4s, and PNG covers.",
+          "accent": "amber"
+        }
+      ],
+      "narration": "Record real live apps safely with built-in Privacy Guard, compress long AI waits with Auto-Pacing, and ship 16:9, 9:16, and covers in one command.",
+      "padBeforeSec": 0.12,
+      "padAfterSec": 0.3,
+      "sfx": [
+        { "atPct": 0.0, "kind": "whoosh", "volume": 0.35 },
+        { "atPct": 0.5, "kind": "pop", "volume": 0.35 }
+      ]
+    },
+    {
+      "id": "outro",
+      "type": "outro",
+      "headline": "Video Studio",
+      "subheadline": "MIT Open Source · Works Standalone or as an AI Coding Agent Skill",
+      "command": "npm run new:project -- my-app",
+      "ctaUrl": "github.com/pandanrain/skills",
+      "narration": "Clone Video Studio, run doctor, and ship your next product launch video in minutes.",
+      "padBeforeSec": 0.12,
+      "padAfterSec": 0.65,
+      "sfx": [
+        { "atPct": 0.0, "kind": "whoosh", "volume": 0.32 },
+        { "atPct": 0.08, "kind": "chime", "volume": 0.42 }
+      ]
+    }
+  ]
+}
